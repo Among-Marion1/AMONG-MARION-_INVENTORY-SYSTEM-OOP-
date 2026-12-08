@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.db
+*.csv
+receipt_*.txt
+.idea/
+.vscode/
